@@ -4,6 +4,7 @@
     - Download it using the **Unity Hub** button
     - Open Unity Hub and install the latest version of `2018.2`
       - Make sure to install WebGL build support
+      - You don't _need_ to install Visual Studio Community or Visual Studio for Mac (because you're installing Rider, next)
       - You can uncheck every other additional package
 1. [Create a JetBrains student account](https://www.jetbrains.com/student/)
     - Make sure to sign up using your @nyu.edu email
