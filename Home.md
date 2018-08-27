@@ -16,6 +16,8 @@
     - Star this repository
 1. Make an [Itch.io](Itch.io) account
 
+**Bring your laptop to class!**
+
 ## RESOURCES
 
 ### Quick Info
