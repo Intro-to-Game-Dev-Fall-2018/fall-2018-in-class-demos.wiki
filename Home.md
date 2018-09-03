@@ -46,6 +46,14 @@
   - An old repo with some useful Unity scripts
   - Some scripts may be outdated or just bad -- your mileage may vary
 
+### Talks & Videos
+
+- [Push & Convey, Jon Blow](http://braid-game.com/news/2008/02/another-lecture-this-time-from-denmark/)
+- [Juice it or Lose it, Petri Purho and Martin Jonasson](http://www.youtube.com/watch?v=Fy0aCDmgnxg)
+- [JetBrains Rider for Unity Development](https://www.youtube.com/watch?v=N7bHiFKC_uQ)
+- [Better Unity Scripting with Rider](https://www.youtube.com/watch?v=7VMeVLMHPEA)
+
+
 <!--
 ### HOW TO EXPORT WEBGL, UPLOAD YOUR GAME TO ITCH.IO, AND TURN IN PROJECTS
 0. install Unity, MAKE SURE YOU CHECKBOXED "WebGL Build Support" IN THE INSTALLER! [it looks like this image](https://static1.squarespace.com/static/54a80d12e4b03ccd2a07ba13/t/56ae9001be7b96d398624585/1454280730161/?format=750w)
