@@ -26,6 +26,7 @@
 
 # Lecture Resources
 
+* [Presentations Folder](https://drive.google.com/open?id=0B-RxoYJ5gyHDX3ZzS2RyUXR1aXM)
 * [[Game Feel]]
 * [[Intro to Shadergraph]]
 
