@@ -1,20 +1,25 @@
 # [[Home]]
-
+<!--
 # Assignments
 
-<!--
+
 * [[Week 01]]
--->
+
 
 
 # Projects
 
-<!--
+
 * [[Midterms]]
 * [[Midterm rubric]]
 * [[Final]]
 * [[Final-Repos]]
 -->
+# Lecture Resources
+
+* [Presentations Folder](https://drive.google.com/open?id=0B-RxoYJ5gyHDX3ZzS2RyUXR1aXM)
+* [[Game Feel]]
+* [[Intro to Shadergraph]]
 
 # FAQ
 
@@ -24,10 +29,6 @@
 * [[Using Git, GitHub, and SourceTree]]
 * [[CollaboratingOnGit]]
 
-# Lecture Resources
 
-* [Presentations Folder](https://drive.google.com/open?id=0B-RxoYJ5gyHDX3ZzS2RyUXR1aXM)
-* [[Game Feel]]
-* [[Intro to Shadergraph]]
 
-# [[Devlogs]]
+<!--# [[Devlogs]]-->
