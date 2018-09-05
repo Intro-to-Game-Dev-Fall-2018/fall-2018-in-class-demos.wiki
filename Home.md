@@ -20,6 +20,8 @@
 
 ## RESOURCES
 
+[Presentations Folder](https://drive.google.com/open?id=189bvjNYD3-ONuqV4eawel-lYuuwdMSRVtf0jnwoPWe8)
+
 ### Quick Info
 
 - [Unity cheat sheet](http://radiatoryang.github.io/unity-cheat-sheet/) by Robert Yang and Ramsey Nasser
