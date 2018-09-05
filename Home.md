@@ -20,7 +20,7 @@
 
 ## RESOURCES
 
-[Presentations Folder](https://drive.google.com/open?id=189bvjNYD3-ONuqV4eawel-lYuuwdMSRVtf0jnwoPWe8)
+[Presentations Folder](https://drive.google.com/open?id=0B-RxoYJ5gyHDX3ZzS2RyUXR1aXM)
 
 ### Quick Info
 
