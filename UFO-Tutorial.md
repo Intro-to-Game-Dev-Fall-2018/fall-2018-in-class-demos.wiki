@@ -1,5 +1,7 @@
 # Overview
 
+Due at the beginning of class on Monday, Sept 10.
+
 1. Complete Unity's 2D UFO Tutorial
 1. Modify the resulting game to make it better in some way
 1. Make a WebGL build and upload to an Itch.io project page
