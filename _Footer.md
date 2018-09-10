@@ -8,3 +8,4 @@
 [Tron](https://electron530.itch.io/he-rises)<br/>
 [Ashwin](https://atanks.itch.io/my-ufo)<br/>
 [Rue (waitlist)](https://occult.itch.io/flowers)
+[Nicole](https://nicolelele.itch.io/space-friends)
