@@ -7,5 +7,5 @@
 [Gabriel G.](https://productofboredom.itch.io/modified-ufo-tutorial)<br/>
 [Tron](https://electron530.itch.io/he-rises)<br/>
 [Ashwin](https://atanks.itch.io/my-ufo)<br/>
-[Rue (waitlist)](https://occult.itch.io/flowers)
+[Rue (waitlist)](https://occult.itch.io/flowers)<br/>
 [Nicole](https://nicolelele.itch.io/space-friends)
