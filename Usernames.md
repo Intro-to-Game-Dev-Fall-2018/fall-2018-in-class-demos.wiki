@@ -2,7 +2,6 @@ jaminhaber
 penguincoco
 nicoleshean
 cynrael
-HuronLokhart(Jamie)
+HuronLokhart
 mickeytorres
-aktanuku96
-GabrielGroenendaal
+electron530
